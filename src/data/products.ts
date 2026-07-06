@@ -34,7 +34,7 @@ export const products: Product[] = [
     images: [
       'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=1200&q=80',
       'https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=1200&q=80',
-      'https://images.unsplash.com/photo-1620582658703-3a977d00f080?w=1200&q=80',
+      'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1200&q=80',
       'https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=1200&q=80',
     ],
     description:
@@ -108,7 +108,7 @@ export const products: Product[] = [
     reviewCount: 158,
     images: [
       'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200&q=80',
-      'https://images.unsplash.com/photo-1612099635225-09b9d4a8d4e3?w=1200&q=80',
+      'https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=1200&q=80',
       'https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=1200&q=80',
       'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=1200&q=80',
     ],

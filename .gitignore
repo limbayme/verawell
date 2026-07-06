@@ -4,6 +4,7 @@ node_modules/
 # Next.js
 .next/
 .open-next/
+.wrangler/
 out/
 
 # Production
@@ -20,6 +21,7 @@ pnpm-debug.log*
 # Environment
 .env
 .env*.local
+.dev.vars
 
 # OS/editor
 .DS_Store
@@ -34,3 +36,4 @@ pnpm-debug.log*
 *.docx
 verawell.html
 docx_render/
+verawell-background/

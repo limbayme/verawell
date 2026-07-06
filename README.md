@@ -4,7 +4,7 @@ VeraWell is a Next.js storefront prototype for a European furniture DTC and B2B 
 
 ## Tech Stack
 
-- Next.js 14 App Router
+- Next.js 15 App Router
 - React 18
 - TypeScript
 - Tailwind CSS
@@ -24,11 +24,22 @@ Open `http://localhost:3000`.
 
 ```bash
 npm run build
-npm start
 ```
 
 ## Cloudflare Deployment
 
-Recommended production path: deploy the Next.js application to Cloudflare Workers using the Cloudflare OpenNext adapter.
+This project is configured for Cloudflare Workers through the OpenNext Cloudflare adapter.
 
-For a pure static version, configure Next.js static export and deploy the generated `out` directory to Cloudflare Pages.
+```bash
+npm run preview
+npm run deploy
+```
+
+Cloudflare settings:
+
+- Repository: `limbayme/verawell`
+- Branch: `main`
+- Deploy command: `npm run deploy`
+- Worker name: `verawell`
+
+The project keeps Next.js image optimization disabled because current product images are remote Unsplash URLs. For production, migrate product media to Cloudflare Images, R2, or a first-party CDN.
